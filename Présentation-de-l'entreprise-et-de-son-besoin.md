@@ -17,7 +17,7 @@ L'entreprise en question est le fablab **Orles Valley**. Tout d'abord qu'est-ce 
 Régis par la [**charte des fablabs**](https://fab.cba.mit.edu/about/charter/) et encadré par la par le Massachusetts Institute of Technology (MIT) et la FabFoundation, ce type d'établissements représente un label dont l'obtention est assujettie au passage de plusieurs étapes très bien définies. Il est aussi possible de suivre une formation dispensée par la [Fab Academy](https://fabacademy.org), un institut de formation qui n'existe pour tout apprendre des fab labs, des critères de "labellisation" et de la gestion de ces lieux.
 Portant cet intitulé de **fablab**, le fablab **Orles Valley** ou **Orles Valley 2** a donc pour objectif d'être un lieu de prototypage et de 
 Comme dit précédemment, cette entreprise est aussi appelée **Orles Valley 2** parce qu'elle se situe dans le second bâtiment du site de **Orles Valley**.
-Le site se compose d'ailleurs de 2 bâtiments: **Orles Valley 2** correspondant au fablab du site comme dit précédemment et **Orles Valley 1** correspondant au **business lab** du site, un établissement dont la mission est de fournir de l'aide et des services divers aux entreprises ainsi que de servir d'incubateur ou de pépinière.
+Le site se compose d'ailleurs de 2 bâtiments: **Orles Valley 2** correspondant au fablab du site comme dit précédemment et **Orles Valley 1** correspondant au **business lab** du site, un établissement dont la mission est de fournir de l'aide et des services divers aux entreprises ainsi que de servir d'incubateur ou de pépinière pour ces dernières.
 
 <a name="two"></a>
 # Histoire de l'entreprise
@@ -34,15 +34,18 @@ Le site se compose d'ailleurs de 2 bâtiments: **Orles Valley 2** correspondant 
 <a name="six"></a>
 # Définition du besoin
 
-À partir de là, le besoin du client est étroitement lié à la gestion quotidienne du lieu des activités au quotidien. Celui-ci demandait un outil numérique en ligne pour répondre aux tâches suivantes:
+À partir de là, le besoin du client est étroitement lié à la gestion quotidienne du lieu, des accès et des activités au quotidien. Celui-ci demandait un outil numérique en ligne pour répondre aux tâches suivantes:
 
 * 
 * 
 * 
-* 
-* 
-* 
-* 
+* gestion des clients, de leur abonnement, de leurs habilitations et de leurs crédits disponible,
+* gestion des locaux et de leurs accès,
+* gestion des machines 
+* gestion, organisation et suivi des formations dispensées,
+* gestion des divers événements (
+
+
 
 <a name="seven"></a>
 # Mot de la fin
