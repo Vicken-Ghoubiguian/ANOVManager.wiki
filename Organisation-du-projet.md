@@ -1,0 +1,10 @@
+* [Comment s'est organisé ce projet ?](),
+* [Identification des différentes tâches](),
+* [Choix d'un outil de gestion des tâches](),
+* [Identification des points bloquants](),
+* [Points bloquants](),
+* [Gestion des points bloquants](),
+* [Élaboration du planning](),
+* [Gestion du planning](),
+* [Définition et mise en œuvre des différents jalons](),
+* [Mot de la fin]()
