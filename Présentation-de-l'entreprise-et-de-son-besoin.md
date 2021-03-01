@@ -36,16 +36,16 @@ Le site se compose d'ailleurs de 2 bâtiments: **Orles Valley 2** correspondant 
 
 À partir de là, le besoin du client est étroitement lié à la gestion quotidienne du lieu, des accès et des activités au quotidien. Celui-ci demandait un outil numérique en ligne pour répondre aux tâches suivantes:
 
-* 
-* 
-* 
-* gestion des clients, de leur abonnement, de leurs habilitations et de leurs crédits disponible,
+* gestion des stocks et des paniers des clients,
+* gestion de la facturation pour les clients,
+* gestion des projets des clients sous forme de hub,
+* gestion des clients, de leur abonnement, de leurs habilitations et de leur crédit disponible,
 * gestion des locaux et de leurs accès,
-* gestion des machines 
+* gestion des machines,
 * gestion, organisation et suivi des formations dispensées,
-* gestion des divers événements (
+* gestion des divers événements (formations, rendez-vous, séminaires...) 
 
-
+Par rapport aux besoins liées à la gestion des locaux, des machines et de la facturation, une forte composante électronique et mécanique sera ajoutée au projet.
 
 <a name="seven"></a>
 # Mot de la fin
