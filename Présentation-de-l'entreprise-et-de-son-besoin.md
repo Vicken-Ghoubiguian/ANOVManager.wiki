@@ -31,6 +31,8 @@ Le site se compose d'ailleurs de 2 bâtiments: **Orles Valley 2** correspondant 
 <a name="five"></a>
 # Vision de l'entreprise pour son développement futur
 
+Sur du plus long terme, il est prévu de faire de ce fablab un lieu de prototypage, de conception et de fabrication à destination des étudiants de l'IMERIR ainsi que d'en faire un incubateur pour les start-up et entreprises issues des étudiants de cette école. Également, il est prévus de 
+
 <a name="six"></a>
 # Définition du besoin
 
