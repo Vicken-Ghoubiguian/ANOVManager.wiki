@@ -22,7 +22,7 @@ Le projet avait démarré sur une solution initiale intitulée [Fab-manager](htt
 * **Critique d'un professionnel**: 
 
 Pour obtenir de l'aide et des précisions dans le développement, je me suis inscrit sur le forum du projet juste [ici]().
-Là j'ai engagé une discussion avec le créateur du projet.
+Là j'ai engagé une discussion avec (alias [sylvainbx](https://github.com/sylvainbx)) le créateur du projet et gérant de la société sleede basé à Grenoble, dont voici le compte [GitHub](https://github.com/sleede) et le [site internet](https://www.sleede.com/). Très intéressé par l'idée d'une badgeuse pour l'accès aux locaux et l'utilisation des machines (partie intégrante du projet), il m'a proposé une entrevue en distanciel via Google meet qui s'est tenue en mars 2020.
 
 <a name="four"></a>
 # Quelques documents
