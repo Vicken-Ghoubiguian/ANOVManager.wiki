@@ -22,7 +22,7 @@ Le projet avait démarré sur une solution initiale intitulée [Fab-manager](htt
 * **Critique d'un professionnel**: 
 
 Pour obtenir de l'aide et des précisions dans le développement, je me suis inscrit sur le forum du projet juste [ici]().
-Là 
+Là j'ai engagé une discussion avec le créateur du projet.
 
 <a name="four"></a>
 # Quelques documents
