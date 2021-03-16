@@ -1,4 +1,4 @@
-* [Définition du besoin](),
+* [Définition du besoin](#one),
 * [Évolution du besoin](),
 * [Définition et exploration de solutions alternatives](),
 * [Diagrammes UML](),
@@ -6,5 +6,23 @@
 	* [Diagramme de séquence](),
 	* [Diagramme de classes]()
 
-* [Quelques documents](),
+* [Quelques documents](#five),
 * [Mot de la fin]()
+
+<a name="one"></a>
+# Définition du besoin
+
+<a name="five"></a>
+# Quelques documents
+
+* [Présentation de prototypage](https://docs.google.com/presentation/d/1XGWjXl-P0qX5_n3dSKeDi0_nrdwqoUb8/edit#slide=id.p1),
+* [Cahier des charges](https://docs.google.com/document/d/1iNctN_aXjyjsRL9llGXuxCkM3gWW5dEq/edit?usp=drive_web&ouid=118393984728422485675&rtpof=true),
+* [Liste des tâches du projet - solution initiale de reprise d'un outil existant](https://docs.google.com/spreadsheets/d/1LrTPjKB_-OCXDMOOyd-yt42aFDv7QCcs/edit#gid=695945423),
+* [Liste des tâches du projet - solution alternative de développement d'un nouvel outil](https://docs.google.com/spreadsheets/d/1BCKXCeNdYmsv6CHaVmOFWeoYhf7LY0kh/edit#gid=676335369),
+* [Schéma technique](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
+* [Diagrammes UML (plantuml)](https://docs.google.com/document/d/1X67TlAF_NtH1ZSc0T3hezx6NPl1EKQSe/edit),
+* Diagrammes UML (png):
+- [Diagramme de cas d'utilisation](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
+- [Diagramme de séquence sur l'enregistrement du client](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
+- [Diagramme de séquence sur l'ouverture de la porte](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
+- [Diagramme de séquence sur l'utilisation des machines](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
