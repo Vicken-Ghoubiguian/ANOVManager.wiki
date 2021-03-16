@@ -13,6 +13,8 @@
 <a name="three"></a>
 # Définition et exploration de solutions alternatives
 
+Le projet avait démarré sur une solution initiale intitulée [Fab-manager](https://github.com/sleede/fab-manager).
+
 <a name="four"></a>
 # Quelques documents
 
