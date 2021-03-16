@@ -13,7 +13,13 @@
 <a name="three"></a>
 # Définition et exploration de solutions alternatives
 
-Le projet avait démarré sur une solution initiale intitulée [Fab-manager](https://github.com/sleede/fab-manager).
+Le projet avait démarré sur une solution initiale intitulée [Fab-manager](https://github.com/sleede/fab-manager). Si celui-ci comportait toutes les fonctionnalités nécessaires pour la gestion minimale du FabLab Orles Valley, celui-ci comportait également plusieurs problèmes:
+
+* **Codé en Ruby**:
+* **Obsolescence de la partie JavaScript**: 
+* **Refondation du projet**:
+* **Installation très compliquée d'une version de développement**:
+* **Critique d'un professionnel**: 
 
 <a name="four"></a>
 # Quelques documents
