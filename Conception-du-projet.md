@@ -7,7 +7,7 @@
 	* [Diagramme de classes]()
 
 * [Quelques documents](#five),
-* [Mot de la fin]()
+* [Mot de la fin](#six)
 
 <a name="one"></a>
 # Définition du besoin
@@ -27,3 +27,8 @@ Diagrammes UML (png):
 * [Diagramme de séquence sur l'enregistrement du client](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
 * [Diagramme de séquence sur l'ouverture de la porte](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
 * [Diagramme de séquence sur l'utilisation des machines](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB).
+
+<a name="six"></a>
+# Mot de la fin
+
+Pour conclure, la conception de ce projet a évolué en parallèle de l'évolution du projet d'ouverture du FabLab Orles Valley ainsi que de sa conception.
