@@ -20,9 +20,10 @@
 * [Liste des tâches du projet - solution initiale de reprise d'un outil existant](https://docs.google.com/spreadsheets/d/1LrTPjKB_-OCXDMOOyd-yt42aFDv7QCcs/edit#gid=695945423),
 * [Liste des tâches du projet - solution alternative de développement d'un nouvel outil](https://docs.google.com/spreadsheets/d/1BCKXCeNdYmsv6CHaVmOFWeoYhf7LY0kh/edit#gid=676335369),
 * [Schéma technique](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
-* [Diagrammes UML (plantuml)](https://docs.google.com/document/d/1X67TlAF_NtH1ZSc0T3hezx6NPl1EKQSe/edit),
-* Diagrammes UML (png):
-⋅⋅* [Diagramme de cas d'utilisation](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
-⋅⋅* [Diagramme de séquence sur l'enregistrement du client](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
-⋅⋅* [Diagramme de séquence sur l'ouverture de la porte](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
-⋅⋅* [Diagramme de séquence sur l'utilisation des machines](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
+* [Diagrammes UML (plantuml)](https://docs.google.com/document/d/1X67TlAF_NtH1ZSc0T3hezx6NPl1EKQSe/edit).
+
+Diagrammes UML (png):
+* [Diagramme de cas d'utilisation](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
+* [Diagramme de séquence sur l'enregistrement du client](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
+* [Diagramme de séquence sur l'ouverture de la porte](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
+* [Diagramme de séquence sur l'utilisation des machines](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB).
