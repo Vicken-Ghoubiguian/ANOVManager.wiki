@@ -1,13 +1,8 @@
 * [Définition du besoin](#one),
 * [Évolution du besoin](#two),
 * [Définition et exploration de solutions alternatives](#three),
-* [Diagrammes UML](),
-	* [Diagramme de cas d'utilisation](),
-	* [Diagramme de séquence](),
-	* [Diagramme de classes]()
-
-* [Quelques documents](#five),
-* [Mot de la fin](#six)
+* [Quelques documents](#four),
+* [Mot de la fin](#five)
 
 <a name="one"></a>
 # Définition du besoin
@@ -18,7 +13,7 @@
 <a name="three"></a>
 # Définition et exploration de solutions alternatives
 
-<a name="five"></a>
+<a name="four"></a>
 # Quelques documents
 
 * [Présentation de prototypage](https://docs.google.com/presentation/d/1XGWjXl-P0qX5_n3dSKeDi0_nrdwqoUb8/edit#slide=id.p1),
@@ -34,7 +29,7 @@ Diagrammes UML (png):
 * [Diagramme de séquence sur l'ouverture de la porte](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB),
 * [Diagramme de séquence sur l'utilisation des machines](https://drive.google.com/drive/folders/1dZLLh8XQbwAJhj7saVVUBnMwLHtaBFuB).
 
-<a name="six"></a>
+<a name="five"></a>
 # Mot de la fin
 
 Pour conclure, la conception de ce projet a évolué en parallèle de l'évolution du projet d'ouverture du FabLab Orles Valley ainsi que de sa conception.
