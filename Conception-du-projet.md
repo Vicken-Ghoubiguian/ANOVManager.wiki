@@ -1,6 +1,6 @@
 * [Définition du besoin](#one),
-* [Évolution du besoin](),
-* [Définition et exploration de solutions alternatives](),
+* [Évolution du besoin](#two),
+* [Définition et exploration de solutions alternatives](#three),
 * [Diagrammes UML](),
 	* [Diagramme de cas d'utilisation](),
 	* [Diagramme de séquence](),
@@ -11,6 +11,12 @@
 
 <a name="one"></a>
 # Définition du besoin
+
+<a name="two"></a>
+# Évolution du besoin
+
+<a name="three"></a>
+# Définition et exploration de solutions alternatives
 
 <a name="five"></a>
 # Quelques documents
