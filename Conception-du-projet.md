@@ -21,6 +21,9 @@ Le projet avait démarré sur une solution initiale intitulée [Fab-manager](htt
 * **Installation très compliquée d'une version de développement**:
 * **Critique d'un professionnel**: 
 
+Pour obtenir de l'aide et des précisions dans le développement, je me suis inscrit sur le forum du projet juste [ici]().
+Là 
+
 <a name="four"></a>
 # Quelques documents
 
