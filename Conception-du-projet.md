@@ -16,9 +16,9 @@ Le projet initial du FabLab Orles Valley consistait au départ à accueillir des
 * gestion des espaces du bâtiment avec possibilité d'en contrôler l'accès à certains types d'utilisateurs sur certains critères (heure et date de réservation, habilitations...),
 * gestion de l'accès aux machines par les clients selon le crédit dont ils disposent et leurs habilitations, 
 * gestion du crédit des clients pour l’utilisation des machines pour tant de temps et coutant tel prix,
-*
-*
+* gestion de l'attribution des cartes RFID d'identification des clients
 
+De plus, 
 À partir de là, un cahier des charges a été rédigé et différents schémas et diagrammes UML ont été élaborés.
 
 <a name="two"></a>
