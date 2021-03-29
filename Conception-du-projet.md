@@ -31,7 +31,7 @@ Le projet avait démarré sur une solution initiale intitulée [Fab-manager](htt
 * **Codé en Ruby**:
 * **Obsolescence de la partie JavaScript**: la partie JavaScript utilisait encore le framework **AngularJS** alors que ce dernier allait très prochainement devenir obsolète pour être remplacé par **Angular**,
 * **Refondation du projet**: le projet était aussi en pleine refondation et redéfinition pendant que la piste de [Fab Manager]() était très sérieusement explorée,
-* **Installation très compliquée d'une version de développement**:
+* **Installation très complexe d'une version de développement**:
 * **Critique d'un professionnel**: 
 
 Pour obtenir de l'aide et des précisions dans le développement, je me suis inscrit sur le forum du projet juste [ici]().
