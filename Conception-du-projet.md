@@ -7,6 +7,8 @@
 <a name="one"></a>
 # Définition du besoin
 
+Le projet initial du FabLab Orles Valley consistait au départ à accueillir des entreprises, des auto-entrepreneurs et des start-up tout en mettant à leur disposition les machines (imprimantes 3 D, fers à souder, robots...) et du conseil aux entreprises. Ce projet initial intégrait également une composante éducative en organisant des formations en modélisation et impression 3D, codage... Dans ce but, un système de gestion de tout le FabLab devait être développé. Il devait comporter les fonctionnalités suivantes: 
+
 <a name="two"></a>
 # Évolution du besoin
 
