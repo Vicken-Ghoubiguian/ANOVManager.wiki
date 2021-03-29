@@ -29,8 +29,8 @@ Le projet initial du FabLab Orles Valley consistait au départ à accueillir des
 Le projet avait démarré sur une solution initiale intitulée [Fab-manager](https://github.com/sleede/fab-manager). Si celui-ci comportait toutes les fonctionnalités nécessaires pour la gestion minimale du FabLab Orles Valley, celui-ci comportait également plusieurs problèmes:
 
 * **Codé en Ruby**:
-* **Obsolescence de la partie JavaScript**: 
-* **Refondation du projet**:
+* **Obsolescence de la partie JavaScript**: la partie JavaScript utilisait encore le framework **AngularJS** alors que ce dernier allait très prochainement devenir obsolète pour être remplacé par **Angular**,
+* **Refondation du projet**:le projet était aussi en pleine refondation et redéfinition pendant que la piste de [Fab Manager]() était très sérieusement explorée.
 * **Installation très compliquée d'une version de développement**:
 * **Critique d'un professionnel**: 
 
