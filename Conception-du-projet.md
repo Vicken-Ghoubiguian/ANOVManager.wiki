@@ -7,14 +7,15 @@
 <a name="one"></a>
 # Définition du besoin
 
-Le projet initial du FabLab Orles Valley consistait au départ à accueillir des entreprises, des auto-entrepreneurs et des start-up tout en mettant à leur disposition les machines (imprimantes 3 D, fers à souder, robots...) et du conseil aux entreprises. Ce projet initial intégrait également une composante éducative en organisant des formations en modélisation et impression 3D, codage... Dans ce but, un système de gestion de tout le FabLab devait être développé. Il devait comporter les fonctionnalités suivantes:
+Le projet initial du FabLab Orles Valley consistait au départ à accueillir des entreprises, des auto-entrepreneurs et des start-up tout en mettant à leur disposition les machines (imprimantes 3D, fers à souder, robots...) et du conseil aux entreprises. Ce projet initial intégrait également une composante éducative en organisant des formations en modélisation et impression 3D, codage... Dans ce but, un système de gestion de tout le FabLab devait être développé. Il devait comporter les fonctionnalités suivantes:
 
-*
-*
-*
-*
-*
-*
+* gestion des utilisateurs avec leur enregistrement dans la base de données,
+* gestion des événements, des rendez-vous et des formations dispensées dans les locaux du FabLab Orles Valley,
+* gestion des stocks avec enregistrement d'un nouveau produit dans la base de données ainsi que d'un nouveau type de produit,
+* gestion des paniers des clients avec les produits empruntés et l'heure de retour,
+* gestion des espaces du bâtiment avec possibilité d'en contrôler l'accès à certains types d'utilisateurs sur certains critères (heure et date de réservation, habilitations...),
+* gestion de l'accès aux machines par les clients selon le crédit dont ils disposent et leurs habilitations, 
+* gestion du crédit des clients pour l’utilisation des machines pour tant de temps et coutant tel prix,
 *
 *
 
