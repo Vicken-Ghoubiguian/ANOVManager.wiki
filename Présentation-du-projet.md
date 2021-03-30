@@ -42,6 +42,20 @@ Ce projet était également pensé pour être un projet open source et consultab
 <a name="technologies_utilisees"></a>
 ## Technologies utilisées
 
+Le développement, le déploiement et l'utilisation du système ANOVManager:
+
+*
+*
+*
+*
+*
+*
+*
+*
+*
+
+Cette liste ci-dessus est exhaustive.
+
 <a name="amelioration_utilisees"></a>
 ## Améliorations possibles
 
