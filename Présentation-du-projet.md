@@ -42,17 +42,19 @@ Ce projet était également pensé pour être un projet open source et consultab
 <a name="technologies_utilisees"></a>
 ## Technologies utilisées
 
-Le développement, le déploiement et l'utilisation du système ANOVManager:
+Le développement, le déploiement et l'utilisation du système ANOVManager requièrent ces technologies-ci:
 
-*
-*
-*
-*
-*
-*
-*
-*
-*
+* **Python**:
+* **framework Django**:
+* **pip**:
+* **jQuery**:
+* **jQuery UI**:
+* **Bootstrap**:
+* **Font Awesome**:
+* **Base de données MySQL**:
+* **Git**:
+* **Docker**:
+* **Docker compose**:
 
 Cette liste ci-dessus est exhaustive.
 
