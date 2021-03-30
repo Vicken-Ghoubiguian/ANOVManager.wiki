@@ -11,6 +11,8 @@
 <a name="definition_du_projet"></a>
 ## Définition du projet
 
+En partant de la définition de son besoin (voir [ici]()), 
+
 <a name="definition_du_produit_fini"></a>
 ## Définition du produit fini
 
