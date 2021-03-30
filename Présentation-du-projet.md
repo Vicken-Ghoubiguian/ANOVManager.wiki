@@ -44,17 +44,17 @@ Ce projet était également pensé pour être un projet open source et consultab
 
 Le développement, le déploiement et l'utilisation du système ANOVManager requièrent ces technologies-ci:
 
-* **Python**:
-* **framework Django**:
-* **pip**:
-* **jQuery**:
-* **jQuery UI**:
-* **Bootstrap**:
-* **Font Awesome**:
-* **Base de données MySQL**:
-* **Git**:
-* **Docker**:
-* **Docker compose**:
+* **Python**: `Python` est un language de programmation et un écosystème logiciel compté parmi les plus utilisés au monde et les plus simples à prendre en main,
+* **Django**: `Django` est un framework open source écrit en Python pour vous permettre de développer des applications web,
+* **pip**: `pip` est un utilitaire pour l'installation et la gestion de packages python,
+* **jQuery**: `jQuery` est une bibliothèque JavaScript permettant la mise au point d'effets dans les pages web,
+* **jQuery UI**: `jQuery UI` est une extension du framework jQuery présenté précédemment, permettant la mise au point d'effets pour les widgets de la page web,
+* **Bootstrap**: `Bootstrap` est une collection d'outils pour la mise en place du design des pages web,
+* **Font Awesome**: `Font Awesome` est une police d'écriture et (surtout) une boîte à icônes basées sur CSS, LESS et SASS
+* **MySQL**: `MySQL` est un moteur de gestion de bases de données permettant le stockage et la gestion des données relatives au bon fonctionnement du FabLab Orles Valley,
+* **Git**: `git` est l'utilitaire de gestion de versions utilisé par le projet ANOVManager et qui sera utilisé pour le mettre à jour et le déployer facilement,
+* **Docker**: `Docker` est un moteur logiciel permettant la génération, le déploiement et la gestion d'applications dans des conteneurs logiciels,
+* **Docker compose**: `Docker compose` est un outil logiciel permettant la génération, le déploiement et la gestion d'applications multi-containers avec Docker
 
 Cette liste ci-dessus est exhaustive.
 
