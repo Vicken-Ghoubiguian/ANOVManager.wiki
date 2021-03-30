@@ -2,11 +2,11 @@
 * [Génération de la documentation: comment faire ?]()
 	* [Commentaires dans le code](),
 	* [Générateur de documentation](),
-	* [Wiki du projet GitLab]()
+	* [Wiki du projet GitHub]()
 
 * [Commentaires dans le code](),
 * [Générateur de documentation](),
-* [Wiki du projet GitLab](),
+* [Wiki du projet GitHub](),
 	* [Présentation](),
 	* [Utilité](),
 	* [Rédaction]()
