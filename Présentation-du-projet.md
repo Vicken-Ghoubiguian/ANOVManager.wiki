@@ -47,6 +47,7 @@ Ce projet était également pensé pour être un projet open source et consultab
 
 Ce projet comporte également plusieurs idées possibles d'amélioration pour le rendre plus flexible, complet et adaptable pour tous les intéressés:
 
+* passer du RFID à une technologie plus sûre pour l'identification et la surveillance des différents publics et des locaux,
 * développement d'un système de "sonnette" (l'appui sur un bouton réceptionné par le système ANOVManager fait alerter le fabmanager par SMS sur son smartphone),
 * développement d'un système de plug-in,
 * construction d'une forte communauté de makers, de développeurs, de mécaniciens et d'électroniciens autour de ce projet,
