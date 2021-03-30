@@ -11,7 +11,18 @@
 <a name="definition_du_projet"></a>
 ## Définition du projet
 
-En partant de la définition de son besoin (voir [ici]()), 
+En partant de la définition de son besoin (voir [ici](https://github.com/Vicken-Ghoubiguian/ANOVManager/wiki/D%C3%A9finition-du-besoin-et-conception-du-projet)), un projet visant à développer puis à déployer un système logiciel et électronique de gestion de l'ensemble du FabLab Orles Valley pour l'accueil des entreprises, des auto-entrepreneurs, des start-up et des étudiants avec leurs intervenants. Ce système y comprenait donc:
+
+* gestion des utilisateurs avec leur enregistrement dans la base de données,
+* gestion des événements, des rendez-vous et des formations dispensées dans les locaux du FabLab Orles Valley,
+* gestion des stocks avec enregistrement d'un nouveau produit dans la base de données ainsi que d'un nouveau type de produit,
+* gestion des paniers des clients avec les produits empruntés et l'heure de retour,
+* gestion des espaces du bâtiment avec possibilité d'en contrôler l'accès à certains types d'utilisateurs sur certains critères (heure et date de réservation, habilitations...),
+* gestion de l'accès aux machines par les clients selon le crédit dont ils disposent et leurs habilitations,
+* gestion du crédit des clients pour l’utilisation des machines pour tant de temps et coutant tel prix,
+* gestion de l'attribution des cartes RFID d'identification des clients
+
+Ce projet était également pensé pour être un projet open source et consultable sur le compte GitHub ou GitLab public et officiel du FabLab Orles Valley.
 
 <a name="definition_du_produit_fini"></a>
 ## Définition du produit fini
