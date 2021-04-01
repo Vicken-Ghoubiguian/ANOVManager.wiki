@@ -9,7 +9,7 @@
 <a name="one" ></a>
 # Identité de l'entreprise, définition et secteur d'activité
 
-L'entreprise en question est le fablab **Orles Valley**. Tout d'abord qu'est-ce qu'un fablab ? Correspondant à la contraction du terme anglais de **fabrication laboratory** et traduisible en français sous le nom de **laboratoire de fabrication**, un **fablab** est un endroit disposant de machines, d'outils et de personnes compétentes pour bricoler, prototyper et développer tout types d'objets. Il est à distinguer du **makerspace** et du **hackerspace**. Expliquons plus en détail ces termes:
+L'entreprise en question est le fablab **Orles Valley**. Pour commencer, qu'est-ce qu'un fablab ? Correspondant à la contraction du terme anglais de **fabrication laboratory** et traduisible en français sous le nom de **laboratoire de fabrication**, un **fablab** est un endroit disposant de machines, d'outils et de personnes compétentes pour bricoler, prototyper et développer tout types d'objets. Il est à distinguer du **makerspace** et du **hackerspace**. Expliquons plus en détail ces termes:
 
 * le terme de **hackerspace** désigne un type d'établissements communautaires et ouverts dans lequel des gens partageant un intérêt commun se retrouvent, mutualisent ressources et savoirs et collaborent à des projets et du prototypage.
 * le terme de **makerspace** désigne quant à lui une évolution du précédent dans laquelle des machines-outils (avec ou sans commande numérique) habituellement réservées aux professionnels sont mises à disposition du public dans un but de prototypage rapide ou de production à petite échelle.
