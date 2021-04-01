@@ -18,8 +18,7 @@ Le projet initial du FabLab Orles Valley consistait au départ à accueillir des
 * gestion du crédit des clients pour l’utilisation des machines pour tant de temps et coutant tel prix,
 * gestion de l'attribution des cartes RFID d'identification des clients
 
-De plus, 
-À partir de là, un cahier des charges a été rédigé et différents schémas et diagrammes UML ont été élaborés.
+De plus à partir de là, un cahier des charges a été rédigé et différents schémas et diagrammes UML ont été élaborés.
 
 <a name="two"></a>
 # Évolution du besoin
